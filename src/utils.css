@@ -1,0 +1,31 @@
+.text-center {
+  text-align: center;
+}
+
+.bg-red {
+  background: rgb(160, 43, 43);
+}
+
+.mx-auto {
+  margin: auto;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.row input {
+  font-size: 20px;
+  margin: 0;
+  padding: 13px 0px;
+  border: 2px solid black;
+  border-radius: 5px;
+}
